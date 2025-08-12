@@ -76,7 +76,6 @@ Results appear in `results/` with the filenames listed in the tree above.
 
 ## 🛠️ Troubleshooting
 
-- **Double `.sas.sas` extension** on Table 3 script: rename to `03_table3_modifiable.sas`.
 - If you see `Invalid reference value` or `variable should be either numeric or specified in the CLASS statement`, ensure you ran `00_setup.sas` first (it creates the `*_c` character variables and formats that stabilize CLASS references).
 - If RTF files don’t appear, verify write permissions on the `results/` folder and that ODS RTF isn’t redirected elsewhere in your SAS session.
 
