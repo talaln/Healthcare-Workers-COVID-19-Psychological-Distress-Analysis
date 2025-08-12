@@ -1,0 +1,57 @@
+cff-version: 1.2.0
+title: "Healthcare Workers’ COVID-19 Psychological Distress — Analysis"
+message: "If you use this code, please cite the paper and this repository."
+authors:
+  - family-names: Altwaijri
+    given-names: Yasmin
+  - family-names: Bilal
+    given-names: Lisa
+  - family-names: Almeharish
+    given-names: Amani
+  - family-names: BinMuammar
+    given-names: Abdulrahman
+  - family-names: DeVol
+    given-names: Edward
+  - family-names: Hyder
+    given-names: Sanaa
+  - family-names: Naseem
+    given-names: Mohammad Talal
+  - family-names: Alfattani
+    given-names: Areej
+  - family-names: AlShehri
+    given-names: Abdussalam Ali
+  - family-names: Almatrafi
+    given-names: Rami
+version: 1.0.0
+doi: 10.1371/journal.pone.0268976
+date-released: 2025-08-11
+repository-code: https://github.com/talaln/Healthcare-Workers-COVID-19-Psychological-Distress-Analysis.git
+preferred-citation:
+  type: article
+  authors:
+    - family-names: Altwaijri
+      given-names: Y.
+    - family-names: Bilal
+      given-names: L.
+    - family-names: Almeharish
+      given-names: A.
+    - family-names: BinMuammar
+      given-names: A.
+    - family-names: DeVol
+      given-names: E.
+    - family-names: Hyder
+      given-names: S.
+    - family-names: Naseem
+      given-names: M. T.
+	- family-names: Alfattani
+      given-names: A.
+    - family-names: AlShehri
+      given-names: A. A.
+    - family-names: Almatrafi
+      given-names: R.  
+  title: "Psychological distress reported by healthcare workers in Saudi Arabia during the COVID-19 pandemic: A cross-sectional study"
+  journal: "PLOS ONE"
+  volume: "17"
+  issue: "6"
+  year: 2022
+  doi: 10.1371/journal.pone.0268976

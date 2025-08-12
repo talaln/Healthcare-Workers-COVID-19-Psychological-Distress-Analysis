@@ -1,0 +1,43 @@
+variable,description,type,coding
+respondent_id,Primary key (unique respondent identifier),string,RESP000001..RESP002000
+hospital,Healthcare facility code (7 sites),int,"{""1"": ""KFSH&RC - Riyadh"", ""2"": ""KFSH&RC (KFNCCC) - Riyadh"", ""3"": ""KFSH&RC - Jeddah"", ""4"": ""KFSH&RC - Medinah"", ""5"": ""KFSH&RC - (City not mentioned)"", ""6"": ""Prince Mohammad Bin Abdulaziz Hospital"", ""7"": ""King Faisal Hospital""}"
+gender,Gender (coded),int,"{""1"": ""Male"", ""2"": ""Female""}"
+age,Age group,category,"{""20-29"": ""20-29"", ""30-39"": ""30-39"", ""40-49"": ""40-49"", ""50-59"": ""50-59"", ""60-70"": ""60-70""}"
+marital_status,Marital status (coded),int,"{""1"": ""Single"", ""2"": ""Married"", ""3"": ""Divorced/Separated"", ""4"": ""Widowed""}"
+healthcare_speciality_other_reco,Profession / role (coded),int,"{""1"": ""Nurse"", ""2"": ""Physician"", ""3"": ""Allied Health Professional"", ""4"": ""Non-Clinical Staff"", ""5"": ""Research""}"
+All_department_coded,Department type,int,"{""1"": ""Clinical Dept"", ""2"": ""Non-Clinical Dept""}"
+thirty_day_work,Work status in last 30 days,int,"{""1"": ""Completely teleworking online from home"", ""2"": ""Completely working in the hospital"", ""3"": ""Working from home and the hospital"", ""4"": ""Not working at all / on leave""}"
+covid_contact,Direct contact with COVID-19 patients at work,int,"{""1"": ""Yes"", ""2"": ""No""}"
+close_covid_recoded,Close contacts affected by COVID-19,int,"{""1"": ""None affected"", ""2"": ""Quarantine"", ""3"": ""Infected"", ""4"": ""Hospitalized"", ""5"": ""Someone close to you died""}"
+own_covid_recoded,Self COVID-19 status,int,"{""1"": ""None affected"", ""2"": ""Quarantine"", ""3"": ""Infected"", ""4"": ""Hospitalized""}"
+sleep_insomnia_recoded,Sleep/insomnia frequency,int,"{""1"": ""Always"", ""2"": ""Sometimes"", ""3"": ""Never""}"
+financial_recoded,Household financial impact of COVID-19,int,"{""1"": ""Not applicable"", ""2"": ""Increase in work hours (you/household)"", ""3"": ""Other income loss (retirement, stocks, etc.)"", ""4"": ""Job loss/laid off/reduced hours (you/household)""}"
+worried,Overall worry (4-pt scale),int,"{""4"": ""Very worried"", ""3"": ""Somewhat worried"", ""2"": ""Not very worried"", ""1"": ""Not worried at all""}"
+infected,Worry: getting infected (3-pt),int,"{""3"": ""Worries me a lot"", ""2"": ""Worries me somewhat"", ""1"": ""Does not worry me at all""}"
+infect_others,Worry: infecting others (3-pt),int,"{""3"": ""Worries me a lot"", ""2"": ""Worries me somewhat"", ""1"": ""Does not worry me at all""}"
+protective_equipment,Worry: protective equipment (3-pt),int,"{""3"": ""Worries me a lot"", ""2"": ""Worries me somewhat"", ""1"": ""Does not worry me at all""}"
+infect_family,Worry: infecting family (3-pt),int,"{""3"": ""Worries me a lot"", ""2"": ""Worries me somewhat"", ""1"": ""Does not worry me at all""}"
+die,Worry: dying (3-pt),int,"{""3"": ""Worries me a lot"", ""2"": ""Worries me somewhat"", ""1"": ""Does not worry me at all""}"
+lonely,Worry: loneliness (3-pt),int,"{""3"": ""Worries me a lot"", ""2"": ""Worries me somewhat"", ""1"": ""Does not worry me at all""}"
+travel_ban,Worry: travel ban (3-pt),int,"{""3"": ""Worries me a lot"", ""2"": ""Worries me somewhat"", ""1"": ""Does not worry me at all""}"
+job,Worry: job security (3-pt),int,"{""3"": ""Worries me a lot"", ""2"": ""Worries me somewhat"", ""1"": ""Does not worry me at all""}"
+food,Worry: access to food (3-pt),int,"{""3"": ""Worries me a lot"", ""2"": ""Worries me somewhat"", ""1"": ""Does not worry me at all""}"
+medical_care,Worry: access to medical care (3-pt),int,"{""3"": ""Worries me a lot"", ""2"": ""Worries me somewhat"", ""1"": ""Does not worry me at all""}"
+continuation_covid19,Worry: continuation of COVID-19 (3-pt),int,"{""3"": ""Worries me a lot"", ""2"": ""Worries me somewhat"", ""1"": ""Does not worry me at all""}"
+fitness,Worry: fitness (3-pt),int,"{""3"": ""Worries me a lot"", ""2"": ""Worries me somewhat"", ""1"": ""Does not worry me at all""}"
+hobbies,Worry: hobbies (3-pt),int,"{""3"": ""Worries me a lot"", ""2"": ""Worries me somewhat"", ""1"": ""Does not worry me at all""}"
+world,Worry: world situation (3-pt),int,"{""3"": ""Worries me a lot"", ""2"": ""Worries me somewhat"", ""1"": ""Does not worry me at all""}"
+stigma,Worry: stigma (3-pt),int,"{""3"": ""Worries me a lot"", ""2"": ""Worries me somewhat"", ""1"": ""Does not worry me at all""}"
+k6_total,"K6 psychological distress total score (0-24, synthetic)",int,0..24
+k6_score_recoded,K6 distress categories (k62fmt),int,"{""1"": ""Severe"", ""2"": ""Mild/Moderate"", ""3"": ""No Distress""}"
+hospital_label,Label for hospital,string,Derived from hospital via hospfmt
+gender_label,Label for gender,string,Derived from gender
+marital_status_label,Label for marital_status,string,Derived from marital_status
+profession_label,Label for healthcare_speciality_other_reco,string,Derived from proffmt
+dept_label,Label for All_department_coded,string,Derived from deptfmt
+work_label,Label for thirty_day_work,string,Derived from workfmt
+covid_contact_label,Label for covid_contact,string,Derived from covidfmt
+close_covid_label,Label for close_covid_recoded,string,Derived from closecovidfmt
+own_covid_label,Label for own_covid_recoded,string,Derived from owncovidfmt
+sleep_label,Label for sleep_insomnia_recoded,string,Derived from sleepfmt
+financial_label,Label for financial_recoded,string,Derived from financefmt
