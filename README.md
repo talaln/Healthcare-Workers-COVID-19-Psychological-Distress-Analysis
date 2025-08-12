@@ -91,4 +91,4 @@ Naseem, M.T., et al. (2025). HCW COVID-19 Psychological Distress — Analysis Co
 
 ## 🙌 Acknowledgments
 
-This repository reflects work by the SNMHS team and collaborators listed in the paper. Analytic code was prepared by **Mohammad Talal Naseem** and colleagues for reproducibility and educational purposes.
+This repository reflects work by the SNMHS team and collaborators listed in the paper. Analytic code was prepared by **Mohammad Talal Naseem** for reproducibility and educational purposes.
