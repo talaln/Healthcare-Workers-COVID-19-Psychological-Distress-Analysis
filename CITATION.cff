@@ -2,26 +2,8 @@ cff-version: 1.2.0
 title: "Healthcare Workers’ COVID-19 Psychological Distress — Analysis"
 message: "If you use this code, please cite the paper and this repository."
 authors:
-  - family-names: Altwaijri
-    given-names: Yasmin
-  - family-names: Bilal
-    given-names: Lisa
-  - family-names: Almeharish
-    given-names: Amani
-  - family-names: BinMuammar
-    given-names: Abdulrahman
-  - family-names: DeVol
-    given-names: Edward
-  - family-names: Hyder
-    given-names: Sanaa
   - family-names: Naseem
     given-names: Mohammad Talal
-  - family-names: Alfattani
-    given-names: Areej
-  - family-names: AlShehri
-    given-names: Abdussalam Ali
-  - family-names: Almatrafi
-    given-names: Rami
 version: 1.0.0
 doi: 10.1371/journal.pone.0268976
 date-released: 2025-08-11
